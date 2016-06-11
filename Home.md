@@ -4,4 +4,4 @@ Trabalho desenvolvido durante a disciplina de Fundamentos de Redes de Computador
 
 ## Integrantes do projeto:
 1. Rafael Fazzolino - 11/0136942 - fazzolino29@gmail.com
-2. João Paulo Ribeiro - 12/00*** - johnnysribeiro@gmail.com
+2. João Paulo Ribeiro - 12/0014378 - johnnys.ribeiro@gmail.com
