@@ -27,7 +27,7 @@ A arquitetura do RADIUS possui funções distintas para cada equipamento partici
 
 * **Servidor RADIUS**: é o host que validará o pedido do NAS. A resposta do pedido de autenticação pode ser positiva (Access-Accept) acompanhada da tabela de parâmetros de resposta ou negativa (Access-Reject) sem nenhum parâmetro.
 
- ### Benefícios de sua utilização
+### Benefícios de sua utilização
 
 Dentre os benefícios de sua utilização, estão:
 * Solução aberta e escalável;
@@ -46,7 +46,23 @@ A natureza distributiva de RADIUS efetivamente separa os processos de segurança
 
 ## FREERADIUS
 
-Falar sobre o freeRadius...
+FreeRADIUS é o maior servidor RADIUS de código aberto do mundo, provendo autenticação, autorização e contabilidade. Bastante utilizado em empresas privadas, órgãos públicos e instituições de ensino. Foi desenvolvido, por Alan DeKok e Miquel Van Smoorendburg, em 1999, de forma a encorajar o desenvolvimento comunitário de extensões.
+
+Sua popularidade é fruto da enorme quantidade de benefícios da sua utilização, bem acima de outros servidores RADIUS existentes no mundo. Entre os benefícios de sua utilização, se encontram:
+* **Funcionalidades**
+   Diferentes tipos de autenticação são melhor suportados pelo FreeRADIUS do que por qualquer outro servidor open-source RADIUS. Um exemplo disso, é o suporte a EAP (Extensible Authentication Protocol), o que nenhum outro servidor open-source RADIUS suporta.
+
+   Outra característica única do FreeRADIUS é a possibilidade de criar servidores virtuais, minimizando os custos de manutenção e configuração em organizações que optem por sua utilização.
+
+* **Modularidade**:
+
+   Sua arquitetura segue um padrão modular, o que facilita a extensão do mesmo pela comunidade de software livre que se interesse. Este padrão facilita a adição e remoção de módulos, sem prejudicar o funcionamento do sistema como um todo.
+
+   Esta flexibilidade viabiliza sua utilização nos mais diferentes contextos, desde a aplicação embarcada (com processamento e memória reduzidos) até máquinas com gigabytes de memória RAM e alto processamento.
+
+* **Escalabilidade**:
+
+   Sua capacidade de tratamento de requisições possui escalabilidade facilitada, reconfigurando algumas configurações padrões. Diversas empresas grandes, com milhões de funcionários, utilizam servidor FreeRADIUS para realização das suas autenticações, por exemplo. E geralmente, apenas um servidor FreeRADIUS é suficiente para sustentar todas as requisições da empresa.
 
 ## Protocolo AAA
 
