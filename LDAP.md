@@ -9,12 +9,16 @@ O X.500 especificava que a comunicação entre o cliente e o servidor do Diretó
 ### Diretório
 Diferente do significado usual de diretório (pastas de um disco rígido), no LDAP, diretório é uma base de dados especializada definida de forma hierárquica, otimizado para leitura suportando métodos de pesquisa, com o propósito de obter uma resposta rápida a um grande volume de consultas e onde são armazenadas as informações estáticas de objetos. Não existem restrições quanto aos objetos que podem ser salvos em um diretório. 
 
+### ObjectClass
+
+Um conjunto de atributos referentes a uma entrada é denominado objectClass. Dado uma entrada definida, são atribuídas um ou mais objectClasses. Esses objectClasses possuem atributos que podem ser obrigatórios ou opcionais. Existem dois tipos de objectClasses: estrutural e auxiliar. Toda a entrada deve ter um objectClass do tipo estrutural e pode ter uma ou mais objectClass auxiliar.
+
 ### Schemas
 
 Os schemas em LDAP permitem manter a consistência dos dados do diretório. Uma característica dos schemas é serem extensíveis e assim é possível adicionar mais atributos ou classes de acordo com as necessidades. Os schemas definem:
 
-*    Quais as classes que podem ser inseridas num diretório;
-*    Quais os atributos de uma determinada classe;
+*    Quais as objectClasses que podem ser inseridas num diretório;
+*    Quais os atributos de uma determinada objectClass;
 *    Os valores possíveis para os atributos;
 
 Se um objeto não obedecer às regras do schema, este não pode ser adicionado no diretório. Por isso, cada entrada é condicionada a uma hierarquia de armazenamento dos dados na base LDAP. Isto é especificado através do Nome Distinto (Distinguished Name) (DN).
@@ -41,3 +45,45 @@ o           | organizationName
 ou          | organizationalUnitName
 st          | stateOrProvinceName
 l           | localityName
+
+### Object Identifier
+
+Cada objectClass ou tipo de atributo tem uma sintaxe que identifica o de tipo de objeto, isto é, um Object Identifier (OID) único.
+
+Os OID's são representados como strings decimais separados por pontos representando uma árvore hierárquica. A Internet Assigned Authority (IANA) é a entidade responsável pelo registo de “sub-árvores”de OID's.
+
+### LDIF 
+
+LDAP Data Interchange Format (LDIF) é um arquivo de texto usado para:
+
+*    Importar dados para o Diretório;
+
+*    Alterar objetos existentes;
+
+*    Criar o Backup do Diretório;
+
+*    A replicação;
+
+### Vantagens e Desvantagens
+
+#### Vantagens
+*    É um padrão aberto;
+
+*    Está otimizado para fazer pesquisas de informação;
+
+*    Centraliza toda a informação trazendo assim enormes benefícios, tais como: um único ponto de administração; menos dados duplicados;
+
+*    Tem um mecanismo de replicação incluído (slurpd);
+
+*    Tem mecanismos de segurança tanto para a autenticação (SASL) como para o troca de dados (SSL/TLS);
+
+*    Atualmente várias aplicações tem suporte para LDAP;
+
+#### Desvantagens
+*    O LDAP em alguns casos não substitui as Bases de Dados Relacionais;
+
+*    Raramente são efetuadas atualizações;
+
+*    Apenas convém ser guardados dados estáticos;
+
+*    Obviamente não é possível relacionar dois atributos, visto que não se trata de uma Base de Dados Relacional mas sim de uma base de dados estruturada hierarquicamente. Exemplo: Não é possível relacionar o código de uma disciplina com o nome da disciplina;
