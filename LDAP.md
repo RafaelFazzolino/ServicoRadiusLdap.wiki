@@ -23,7 +23,7 @@ Se um objeto não obedecer às regras do schema, este não pode ser adicionado n
 
 O Nome Distinto (Distinguished Name) (DN) é usado para identificar uma entrada de forma não única num Serviço de Diretório. Os DN's são compostos por uma sequência de Nomes Distintos Relativos (Relative Distinguished Name) (RDN) e são separados por vírgulas. Por exemplo: 
 
-    dn: uid=1050,ou=people,dc=mundotibrasil,dc=com,dc=br
+    dn: uid=1888,ou=persons,dc=example,dc=com
 
 ### Atributos
 
