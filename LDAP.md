@@ -87,3 +87,13 @@ LDAP Data Interchange Format (LDIF) é um arquivo de texto usado para:
 *    Apenas convém ser guardados dados estáticos;
 
 *    Obviamente não é possível relacionar dois atributos, visto que não se trata de uma Base de Dados Relacional mas sim de uma base de dados estruturada hierarquicamente. Exemplo: Não é possível relacionar o código de uma disciplina com o nome da disciplina;
+
+### Serviços  
+
+#### Slapd - Stand-alone LDAP Daemon  
+
+O slapd é um serviço LDAP autônomo (executa como um servidor único), responsável por ficar escutando ligações nas portas definidas, que podem ser uma ou mais.
+    
+#### Slurpd - Stand-alone LDAP Update Replication Daemon  
+
+O slurpd é também um serviço LDAP autônomo de atualização e replicação de dados entre as Bases de Dados dos vários servidores. Permite replicar as alterações de uma Base de Dados slapd para outra. O slapd produz um log de replicação com alterações, caso esteja configurado desta forma, e então o slurpd lê a partir desse log e envia as alterações para as outras instâncias slapd, via protocolo LDAP. Obs.: Versões mais novas no LDAP utilizam syncrepl no lugar no slurpd.
