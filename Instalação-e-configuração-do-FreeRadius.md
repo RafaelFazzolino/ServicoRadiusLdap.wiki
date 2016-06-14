@@ -1,0 +1,1 @@
+No arquivo /etc/freeradius/sites-enabled/default tivemos que ativar o eap (antes do auth-type LDAP),estava demais e comentado, só tirar o comentário e colocar antes.
