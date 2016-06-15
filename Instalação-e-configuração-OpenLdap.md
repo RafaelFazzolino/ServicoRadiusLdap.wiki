@@ -119,3 +119,4 @@ O resultado deve ser algo como:
 ![](http://imgur.com/QEXEb5N.jpg)
 
 Pronto! Sua base ldap está configurada.
+---
