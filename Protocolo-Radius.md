@@ -66,4 +66,21 @@ Sua popularidade é fruto da enorme quantidade de benefícios da sua utilizaçã
 
 ## Protocolo AAA
 
-Falar sobre o protocolo AAA
+AAA é uma sigla para Authentication, Authorization, Accounting. Que serão explicada abaixo.
+
+### Autenticação
+
+Autenticação se refere ao processo de validação da identidade do usuário combinando as credenciais fornecidas pelo usuário (por exemplo, nome, senha) com aqueles configurados no servidor AAA. Se as credenciais batem, o usuário é autenticado e ganha acesso à rede.
+
+A autenticação pode falhar, também, em casos onde o acesso vem de uma sub-rede que não é esperada pelo servidor AAA.
+
+Uma ISP, por exemplo, pode também negar acesso à rede para autenticar usuários se a conta do usuário estiver suspensa. Um administrador pode escolher permitir acesso limitado à rede para usuários desconhecidos também. Por exemplo, um administrador pode fornecer acesso para uma área onde o usuário pode adquirir uma conectividade adicional. Neste último exemplo, é mais frequentemente vista em pontos de acesso WiFi pagas.
+
+### Autorização
+
+Autorização se refere ao processo de determinar quais permissões serão concedidas ao usuário. Por exemplo, o usuário pode não ser permitido certos tipos de acesso à rede ou permitido à emitir certos comandos.
+
+
+Accounting (Contabilização)
+
+Contabilização se refere à gravação de recursos que o usuário consome durante o tempo que ele está na rede. A informação coletada pode incluir o total de tempo de utilização do sistema, o total de dados enviados, ou a quantidade de dados recebidos pelo usuário durante uma sessão.
