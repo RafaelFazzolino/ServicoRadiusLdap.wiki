@@ -81,6 +81,6 @@ Uma ISP, por exemplo, pode também negar acesso à rede para autenticar usuário
 Autorização se refere ao processo de determinar quais permissões serão concedidas ao usuário. Por exemplo, o usuário pode não ser permitido certos tipos de acesso à rede ou permitido à emitir certos comandos.
 
 
-Accounting (Contabilização)
+### Accounting (Contabilização)
 
 Contabilização se refere à gravação de recursos que o usuário consome durante o tempo que ele está na rede. A informação coletada pode incluir o total de tempo de utilização do sistema, o total de dados enviados, ou a quantidade de dados recebidos pelo usuário durante uma sessão.
